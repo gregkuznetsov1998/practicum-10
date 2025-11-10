@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram id="VQekuIrMM5enYpZhdzWp" name="Страница — 1">
+    <mxGraphModel dx="2066" dy="1155" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="hTXNsKVb_gqV8iA9uy88-2" target="hTXNsKVb_gqV8iA9uy88-5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-2" value="Пациент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="1" vertex="1">
+          <mxGeometry x="380" y="370" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="hTXNsKVb_gqV8iA9uy88-5" target="hTXNsKVb_gqV8iA9uy88-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-5" value="Оплата через защищенный шлюз" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="380" y="460" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-8" target="gu8DVQPk7Mddy2Z8PqHd-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-8" value="Кассир с ограниченными правами" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="380" y="560" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-2" target="gu8DVQPk7Mddy2Z8PqHd-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-2" value="ККМ с шифрованием транзакций" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="660" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-4" target="gu8DVQPk7Mddy2Z8PqHd-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-4" value="Токенизация финансовых данных" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="750" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-5" target="gu8DVQPk7Mddy2Z8PqHd-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-5" value="Запись в 1C через защищенный API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="380" y="850" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-7" target="gu8DVQPk7Mddy2Z8PqHd-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-7" value="Apache Atlas тегирование: financial_data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="380" y="950" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-9" target="gu8DVQPk7Mddy2Z8PqHd-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-9" value="Обмен с 1C Торговля через зашифрованный канал" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1040" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="gu8DVQPk7Mddy2Z8PqHd-10" target="gu8DVQPk7Mddy2Z8PqHd-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-10" value="BigID аудит финансовых операций" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1140" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="gu8DVQPk7Mddy2Z8PqHd-12" value="Collibra согласование политик регуляторных требований" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="380" y="1240" width="130" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

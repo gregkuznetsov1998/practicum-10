@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram id="VQekuIrMM5enYpZhdzWp" name="Страница — 1">
+    <mxGraphModel dx="2066" dy="1155" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-2" target="hTXNsKVb_gqV8iA9uy88-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-2" value="Пациент" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="380" y="370" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-5" target="hTXNsKVb_gqV8iA9uy88-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-5" value="Оплата услуг" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-8" target="hTXNsKVb_gqV8iA9uy88-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-8" target="hTXNsKVb_gqV8iA9uy88-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-8" value="Кассир" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="380" y="560" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-10" value="File Server" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="510" y="750" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-13" target="hTXNsKVb_gqV8iA9uy88-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-13" value="Обмен с 1С Торговля" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="250" y="850" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-15" target="hTXNsKVb_gqV8iA9uy88-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-15" value="1С Бухгалтерия" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="250" y="750" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-19" value="1С Торговля и склад" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="250" y="940" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-21" target="hTXNsKVb_gqV8iA9uy88-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-21" value="ККМ" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="250" y="660" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hTXNsKVb_gqV8iA9uy88-24" target="hTXNsKVb_gqV8iA9uy88-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hTXNsKVb_gqV8iA9uy88-24" value="Excel Учет" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="510" y="660" width="130" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

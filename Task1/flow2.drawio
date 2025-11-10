@@ -1,0 +1,64 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram id="RtpBC78Sl9kSpKr-EaFZ" name="Страница — 1">
+    <mxGraphModel dx="2066" dy="1155" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fjh04STD_GMjipv5KgJH-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-5" target="fjh04STD_GMjipv5KgJH-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-5" value="Запись медицинских данных" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="110" y="320" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-8" target="fjh04STD_GMjipv5KgJH-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-8" value="Папка пациента" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="110" y="420" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-10" target="fjh04STD_GMjipv5KgJH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-10" target="fjh04STD_GMjipv5KgJH-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-10" value="Лаборатория" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="500" y="420" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-12" target="fjh04STD_GMjipv5KgJH-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-12" value="Реестр Анализов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="500" y="520" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-13" value="FileServer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="190" y="630" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-15" target="fjh04STD_GMjipv5KgJH-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-15" value="Файлы обследований" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="110" y="520" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-17" target="fjh04STD_GMjipv5KgJH-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-17" value="Анализы_Date.xlsx" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="300" y="520" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-18" target="fjh04STD_GMjipv5KgJH-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-18" value="Результаты анализов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="300" y="420" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-19" target="fjh04STD_GMjipv5KgJH-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-19" value="Врач" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="110" y="230" width="130" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

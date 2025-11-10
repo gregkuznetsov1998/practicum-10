@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram id="RtpBC78Sl9kSpKr-EaFZ" name="Страница — 1">
+    <mxGraphModel dx="1425" dy="797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-10" target="ip7qfkG_9dEx4jkqrI0e-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-10" value="Лаборатория" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="370" y="230" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="fjh04STD_GMjipv5KgJH-19" target="ip7qfkG_9dEx4jkqrI0e-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fjh04STD_GMjipv5KgJH-19" value="Врач" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;" parent="1" vertex="1">
+          <mxGeometry x="110" y="230" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-1" target="ip7qfkG_9dEx4jkqrI0e-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-1" value="Медицинская система с RBAC доступом" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="110" y="310" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-2" target="ip7qfkG_9dEx4jkqrI0e-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-2" value="Apache Atlas проверка тегов доступа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="110" y="390" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-3" target="ip7qfkG_9dEx4jkqrI0e-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-3" value="Collibra ведение Data Lineage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="110" y="470" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-4" target="ip7qfkG_9dEx4jkqrI0e-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-4" value="API с TLS шифрованием" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="370" y="310" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-5" target="ip7qfkG_9dEx4jkqrI0e-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-5" value="Преобразование данных в структурированный формат" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="370" y="390" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-6" target="ip7qfkG_9dEx4jkqrI0e-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-6" value="Авто-тегирование lab_results" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="370" y="470" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-7" target="ip7qfkG_9dEx4jkqrI0e-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-7" value="Запись медицинских данных в зашифрованную БД" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="240" y="570" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-8" target="ip7qfkG_9dEx4jkqrI0e-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-8" value="Тегирование: medical_records" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="240" y="650" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="ip7qfkG_9dEx4jkqrI0e-9" target="ip7qfkG_9dEx4jkqrI0e-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-9" value="Обфускация чувствительных полей для аналитики" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="240" y="730" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ip7qfkG_9dEx4jkqrI0e-10" value="BigID мониторинг доступа и аномалий" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="240" y="810" width="130" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
